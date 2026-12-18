@@ -1,0 +1,9 @@
+{
+    "medieval": "Rewrite the text in medieval-style English while preserving its original meaning.",
+    "fancy": "Rewrite the text using sophisticated and elegant vocabulary.",
+    "professional": "Rewrite the text in a clear and professional tone.",
+    "grammar": "Correct grammar, spelling, and punctuation while preserving the original wording as much as possible.",
+    "casual": "Rewrite the text in a casual and conversational tone.",
+    "shorten": "Make the text more concise while preserving its original meaning.",
+    "pirate": "Rewrite the text as if speaking like a pirate."
+}
